@@ -1,6 +1,4 @@
 # Environment variables
-.env
-.env.*
 !.env.example
 
 # OSX
@@ -59,3 +57,4 @@ yarn-error.log
 
 # testing
 /coverage
+config.bat
