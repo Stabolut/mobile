@@ -2,7 +2,7 @@
   "search.exclude": {
     "**/.sst": true
   },
-  "task.allowAutomaticTasks": true,
+  "task.allowAutomaticTasks": "off",
   "typescript.tsserver.experimental.enableProjectDiagnostics": true,
   "editor.defaultFormatter": "esbenp.prettier-vscode",
   "typescript.preferences.importModuleSpecifier": "relative",
@@ -17,7 +17,6 @@
   "tasks": {
     "label": "lint on open",
     "type": "shell",
-    "command": "npm run lint",
-    "runOn": "folderOpen"
+    "command": "npm run lint"
   }
 }
