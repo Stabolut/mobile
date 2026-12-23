@@ -57,4 +57,4 @@ yarn-error.log
 
 # testing
 /coverage
-.env
+config.bat
